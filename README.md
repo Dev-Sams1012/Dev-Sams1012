@@ -1,114 +1,109 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:0f2942,100:1a3a5c&height=220&section=header&text=Samuel%20Augusto&fontSize=68&fontColor=58a6ff&fontAlignY=40&animation=fadeIn&desc=Backend%20Engineer%20%7C%20C%2B%2B%20Developer%20%40%20LSBD%20%7C%20UFC&descSize=17&descColor=8b949e&descAlignY=62" width="100%"/>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+<img src="assets/terminal-light.svg" alt="Samuel Augusto — C++ Developer @ LSBD | Learning Rust" width="100%">
+</picture>
+</p>
+
+<p align="center">
+<a href="https://lsbd.ufc.br/"><img src="https://img.shields.io/badge/LSBD-C%2B%2B%20Developer-0f2942?style=for-the-badge&logo=cplusplus&logoColor=38bdf8" alt="LSBD"/></a>
+<a href="https://www.ufc.br/"><img src="https://img.shields.io/badge/UFC-Computer%20Science-1e3a5f?style=for-the-badge&logo=academia&logoColor=white" alt="UFC"/></a>
+<img src="https://img.shields.io/badge/Studying-Rust-9a3412?style=for-the-badge&logo=rust&logoColor=fed7aa" alt="Studying Rust"/>
+<img src="https://komarev.com/ghpvc/?username=Dev-Sams1012&label=Views&color=1e293b&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+## 👋 Hey there
+
+<table>
+<tr>
+<td width="58%" valign="top">
+<p>
+I'm <strong>Samuel</strong>. I study Computer Science at <strong>UFC</strong> and write <strong>C++</strong> at <strong><a href="https://lsbd.ufc.br/">LSBD</a></strong>. I live in Eusébio, Ceará.
+</p>
+<p>
+I'm the kind of person who isn't satisfied with "it works". I want to know <em>why</em> it works: where the memory goes, what makes it slow, and what's really going on underneath.
+</p>
+<p>
+Lately I've been learning <strong>Rust</strong>. The borrow checker and I are still getting to know each other. Away from that, I have a soft spot for old video games 🕹️
+</p>
+</td>
+<td width="42%" valign="top">
+<pre><code>┌── what I like ───────────────┐
+│ ▸ Poking at internals        │
+│ ▸ Building backends          │
+│ ▸ Designing things that grow │
+│ ▸ Figuring out Rust          │
+└──────────────────────────────┘</code></pre>
+</td>
+</tr>
+</table>
+
+## 🛠 What I work with
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&pause=1400&color=58A6FF&center=true&vCenter=true&width=580&lines=%24+whoami+%E2%86%92+samuel-augusto;%24+uname+-a+%E2%86%92+backend+%7C+systems+%7C+internals;%24+echo+%24CURRENT_MISSION+%E2%86%92+shipping+Spring+Boot+%F0%9F%9A%80;%24+locate+passion+%E2%86%92+%2Fusr%2Fbin%2Fcplusplus" alt="Typing SVG" />
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Dev-Sams1012&label=Profile+Views&color=0e75b6&style=flat-square)](https://github.com/Dev-Sams1012)
-&nbsp;
-[![UFC](https://img.shields.io/badge/UFC-Computer%20%20Science-004B8D?style=flat-square&logo=graduation-cap&logoColor=white)](https://www.ufc.br/)
-&nbsp;
-[![LSBD](https://img.shields.io/badge/LSBD-C%2B%2B%20Developer-1a3a5c?style=flat-square&logo=c%2B%2B&logoColor=58a6ff)](https://lsbd.ufc.br/)
+| For | Tools | 
+| ----- | ----- | 
+| **Close to the metal** | <img src="https://skillicons.dev/icons?i=c,cpp,rust,cmake,linux&theme=dark" height="44" alt="Systems Stack"/> | 
+| **I also speak** | <img src="https://skillicons.dev/icons?i=py,java&theme=dark" height="44" alt="Languages"/> | 
+| **Keeping history** | <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="44" alt="VCS"/> | 
+| **Where I type** | <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse&theme=dark" height="44" alt="Editors"/> | 
 
 </div>
 
----
+<p align="center">
+<img src="https://img.shields.io/badge/C%2B%2B-0f2942?style=flat-square&logo=cplusplus&logoColor=38bdf8" alt="C++"/>
+<img src="https://img.shields.io/badge/C-1e293b?style=flat-square&logo=c&logoColor=94a3b8" alt="C"/>
+<img src="https://img.shields.io/badge/Rust-9a3412?style=flat-square&logo=rust&logoColor=fed7aa" alt="Rust"/>
+<img src="https://img.shields.io/badge/CMake-1e3a5f?style=flat-square&logo=cmake&logoColor=white" alt="CMake"/>
+<img src="https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=white" alt="Linux"/>
+<img src="https://img.shields.io/badge/Python-0f766e?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+</p>
 
-## `$ cat profile.json`
+## 🦀 These days
 
-```json
-{
-  "name"     : "Samuel Augusto de Abreu",
-  "role"     : "C++ Developer @LSBD",
-  "university": "Federal University of Ceará",
-  "location" : "Eusébio, CE — Brasil 🇧🇷",
-  "focus"    : [
-    "Backend Engineering",
-    "System Internals",
-    "Scalable Architecture"
-  ],
-  "currently": "Shipping Spring Boot 🚀",
-  "status"   : "Building the invisible backbone of software"
-}
-```
+* **At work:** writing C++ at **LSBD**, the lab where I work at UFC
 
-<br clear="both"/>
+* **Studying:** **Rust**, one compiler error at a time (ownership, borrowing, traits, concurrency and Cargo)
 
----
+* **Curious about:** how memory is laid out and how backends hold up as they grow
 
-## `$ ls -la skills/`
-
-<div align="center">
-
-| Layer | Stack |
-|:---:|:---:|
-| **Systems & Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,cmake,py,linux&theme=dark" height="36"/> |
-| **Backend & Frameworks** | <img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="36"/> |
-| **Data & Infrastructure** | <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="36"/> |
-| **Dev Environment** | <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse&theme=dark" height="36"/> |
-
-</div>
-
----
-
-## `$ git log --oneline --graph`
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Dev-Sams1012&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=0d1117&ring=58a6ff&fire=ff7b54&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak"/>
-</div>
-
----
-
-## `$ ps aux | grep --color=always learning`
-
-```yaml
-# ── Active Processes ──────────────────────────────────────────
-PID   PROCESS              STATUS     PROGRESS
-───   ─────────────────    ──────     ────────────────────────
-001   spring-boot.jar      ACTIVE     ████████░░  building...
-002   cpp-mastery          ONGOING    ██████████  never stops
-003   scalable-arch        READING    ██████░░░░  in progress
-# ─────────────────────────────────────────────────────────────
-```
-
----
-
-## `$ ping me --all-interfaces`
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/samuel-augusto-de-abreu-74a1442a0/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&scale=1.5" height="42" alt="linkedin logo" /></a>
-  &nbsp;
-  <a href="https://gitlab.com/Dev-Sams1012" target="_blank"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white&scale=1.5" height="42" alt="gitlab logo" /></a>
-  &nbsp;
-  <a href="https://instagram.com/samuel.au.ab" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&scale=1.5" height="42" alt="instagram logo" /></a>
-</div>
-
----
-
-## `$ watch -n 1 git log --contributions`
+## 📊 What I've been up to
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Dev-Sams1012/Dev-Sams1012/pacman-output/breakout-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dev-Sams1012/Dev-Sams1012/pacman-output/breakout-contribution-graph.svg">
-  <img alt="contribution graph" src="https://raw.githubusercontent.com/Dev-Sams1012/Dev-Sams1012/pacman-output/breakout-contribution-graph.svg"/>
+<source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+<img src="assets/activity-light.svg" alt="Terminal running git log --graph --activity" width="100%">
 </picture>
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Dev-Sams1012&hide_border=true&background=090d16&stroke=1e293b&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc">
+<img src="https://streak-stats.demolab.com/?user=Dev-Sams1012&hide_border=true&background=f8fafc&stroke=cbd5e1&ring=0369a1&fire=c2410c&currStreakLabel=0369a1&sideLabels=475569&dates=475569&currStreakNum=0f172a&sideNums=0f172a" alt="GitHub contribution streak" width="100%">
+</picture>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Sams1012/Dev-Sams1012/pacman-output/breakout-contribution-graph-dark.svg">
+<img src="https://raw.githubusercontent.com/Dev-Sams1012/Dev-Sams1012/pacman-output/breakout-contribution-graph.svg" alt="Contribution graph played as a Breakout game" width="100%">
+</picture>
+
+<sub>🕹️ every commit is one more brick to break</sub>
+
 </div>
 
----
+## 🔗 Say hi
 
 <div align="center">
-
-```
-╔══════════════════════════════════════════════════════╗
-║  "First, solve the problem. Then, write the code."  ║
-╚══════════════════════════════════════════════════════╝
-```
-
+<a href="https://www.linkedin.com/in/samuel-augusto-de-abreu-74a1442a0/" target="\_blank"><img src="https://img.shields.io/badge/LinkedIn-0f2942?style=for-the-badge&logo=linkedin&logoColor=38bdf8" height="40" alt="LinkedIn"/></a>
+&nbsp;
+<a href="https://gitlab.com/Dev-Sams1012" target="\_blank"><img src="https://img.shields.io/badge/GitLab-9a3412?style=for-the-badge&logo=gitlab&logoColor=fed7aa" height="40" alt="GitLab"/></a>
+&nbsp;
+<a href="https://instagram.com/samuel.au.ab" target="\_blank"><img src="https://img.shields.io/badge/Instagram-1e293b?style=for-the-badge&logo=instagram&logoColor=f8fafc" height="40" alt="Instagram"/></a>
+&nbsp;
+<a href="https://github.com/Dev-Sams1012" target="\_blank"><img src="https://img.shields.io/badge/GitHub-090d16?style=for-the-badge&logo=github&logoColor=38bdf8" height="40" alt="GitHub"/></a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a3a5c,60:0f2942,100:0d1117&height=120&section=footer" width="100%"/>
+<p align="center">
+<sub><code>samuel@lsbd</code> · thanks for stopping by. Made with C++, some Rust and coffee</sub>
+</p>

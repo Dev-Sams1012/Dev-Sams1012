@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="git log --graph --activity">
+<style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}.c{animation:p 1.1s steps(1) infinite}@keyframes p{50%{opacity:0}}
+.f{stroke-dasharray:420;stroke-dashoffset:420;animation:d 2s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}.f{animation:none;stroke-dashoffset:0}}</style>
+<rect x="1" y="1" width="898" height="110" rx="12" fill="#090d16" stroke="#1e293b" stroke-width="2"/>
+<path d="M2 36V14Q2 2 14 2H886Q898 2 898 14V36Z" fill="#111827"/>
+<circle cx="22" cy="19" r="6" fill="#ef4444"/><circle cx="42" cy="19" r="6" fill="#eab308"/><circle cx="62" cy="19" r="6" fill="#22c55e"/>
+<text class="m" x="450" y="24" font-size="13" text-anchor="middle" fill="#94a3b8">samuel@lsbd: ~/activity</text>
+<text class="m" x="24" y="81" font-size="20" textLength="334" lengthAdjust="spacingAndGlyphs" fill="#f8fafc"><tspan fill="#f97316">$</tspan> git log --graph --activity</text>
+<rect class="c" x="366" y="64" width="11" height="21" fill="#38bdf8"/>
+<g fill="none" stroke-width="3"><path class="f" stroke="#38bdf8" d="M510 76H860"/><path class="f" stroke="#f97316" d="M560 76C590 76 590 54 620 54H720C750 54 750 76 780 76"/></g>
+<circle cx="520" cy="76" r="7" fill="#090d16" stroke="#38bdf8" stroke-width="3"/><circle cx="560" cy="76" r="7" fill="#090d16" stroke="#38bdf8" stroke-width="3"/><circle cx="630" cy="54" r="7" fill="#090d16" stroke="#f97316" stroke-width="3"/><circle cx="710" cy="54" r="7" fill="#090d16" stroke="#f97316" stroke-width="3"/><circle cx="670" cy="76" r="7" fill="#090d16" stroke="#38bdf8" stroke-width="3"/><circle cx="780" cy="76" r="7" fill="#090d16" stroke="#38bdf8" stroke-width="3"/><circle cx="860" cy="76" r="7" fill="#090d16" stroke="#38bdf8" stroke-width="3"/></svg>
